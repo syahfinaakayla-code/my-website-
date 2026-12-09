@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Pendidikan Matematika | Syahfina Kayla Ramanda</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        mathBlue: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                            950: '#172554',
+                        },
+                        mathYellow: {
+                            300: '#fde047',
+                            400: '#facc15',
+                            500: '#eab308',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-mathYellow-400 selection:text-mathBlue-900 overflow-x-hidden">
+
+    <!-- Navbar Modern -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/85 backdrop-blur-md border-b border-slate-200/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo / Brand -->
+                <a href="#beranda" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-mathBlue-800 flex items-center justify-center text-mathYellow-400 font-bold text-xl shadow-md group-hover:rotate-6 transition-transform">
+                        ∑
+                    </div>
+                    <div>
+                        <span class="font-bold text-lg text-mathBlue-900 tracking-tight block leading-none">Syahfina Kayla</span>
+                        <span class="text-xs font-medium text-slate-500">Pendidikan Matematika</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-1 bg-slate-100/80 p-1.5 rounded-full border border-slate-200/60">
+                    <a href="#beranda" class="nav-link px-4 py-2 rounded-full text-sm font-medium text-mathBlue-900 bg-white shadow-sm transition-all">Beranda</a>
+                    <a href="#about" class="nav-link px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-mathBlue-800 transition-all">About Me</a>
+                    <a href="#pendidikan" class="nav-link px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-mathBlue-800 transition-all">Pendidikan</a>
+                    <a href="#pekerjaan" class="nav-link px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-mathBlue-800 transition-all">Histori Pekerjaan</a>
+                    <a href="#kontak" class="nav-link px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-mathBlue-800 transition-all">Kontak</a>
+                </nav>
+
+                <!-- CTA Button Desktop -->
+                <div class="hidden md:block">
+                    <a href="#kontak" class="inline-flex items-center gap-2 bg-mathYellow-400 hover:bg-mathYellow-500 text-mathBlue-900 font-semibold text-sm px-5 py-2.5 rounded-full shadow-sm hover:shadow transition-all">
+                        <span>Hubungi Fina</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-xl text-mathBlue-900 hover:bg-slate-100 transition-colors">
+                    <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 shadow-lg">
+            <div class="flex flex-col space-y-2">
+                <a href="#beranda" class="mobile-link px-4 py-3 rounded-xl text-sm font-semibold text-mathBlue-900 bg-mathBlue-50">Beranda</a>
+                <a href="#about" class="mobile-link px-4 py-3 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50">About Me</a>
+                <a href="#pendidikan" class="mobile-link px-4 py-3 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50">Pendidikan</a>
+                <a href="#pekerjaan" class="mobile-link px-4 py-3 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50">Histori Pekerjaan</a>
+                <a href="#kontak" class="mobile-link px-4 py-3 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50">Kontak</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Section 1: Beranda (Hero) -->
+        <section id="beranda" class="pt-32 pb-20 md:pt-40 md:pb-28 relative overflow-hidden">
+            <!-- Dekorasi Latar Minimalis Matematika -->
+            <div class="absolute top-28 right-10 text-mathBlue-100 font-serif text-8xl select-none pointer-events-none opacity-60 hidden lg:block">π</div>
+            <div class="absolute bottom-10 left-10 text-mathYellow-300 font-serif text-7xl select-none pointer-events-none opacity-50 hidden lg:block">∫ f(x)dx</div>
+
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Text Content -->
+                    <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-mathBlue-50 border border-mathBlue-100 text-mathBlue-800 text-xs font-semibold tracking-wide uppercase">
+                            <span class="w-2 h-2 rounded-full bg-mathYellow-400"></span>
+                            Portofolio Mahasiswa & Pendidik Matematika
+                        </div>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-mathBlue-900 tracking-tight leading-tight">
+                            Membangun Logika Lewat <span class="relative inline-block">
+                                <span class="relative z-10">Edukasi Matematika</span>
+                                <span class="absolute bottom-1.5 left-0 w-full h-3.5 bg-mathYellow-400/80 -z-0 rounded-sm"></span>
+                            </span>
+                        </h1>
+                        <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                            Halo! Saya <strong class="text-mathBlue-900">Syahfina Kayla Ramanda</strong> ( akrab disapa <strong class="text-mathBlue-800">Fina</strong> ). Berasal dari Surabaya dengan ketertarikan tinggi pada pengajaran matematika kreatif, literasi numerasi, dan manajemen edukasi digital.
+                        </p>
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                            <a href="#pekerjaan" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-mathBlue-800 hover:bg-mathBlue-900 text-white font-semibold text-sm shadow-lg shadow-mathBlue-800/20 transition-all flex items-center justify-center gap-2">
+                                <span>Histori & Pengalaman</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                            <a href="#about" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-white hover:bg-slate-100 text-mathBlue-900 border border-slate-200 font-semibold text-sm transition-all flex items-center justify-center gap-2">
+                                <span>Profil Lengkap</span>
+                            </a>
+                        </div>
+
+                        <!-- Mini Stats -->
+                        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200/80 max-w-md mx-auto lg:mx-0">
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-extrabold text-mathBlue-900">3+</p>
+                                <p class="text-xs text-slate-500 font-medium">Tahun Mengajar Privat</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-extrabold text-mathBlue-900">15+</p>
+                                <p class="text-xs text-slate-500 font-medium">Modul Numerasi</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-extrabold text-mathBlue-900">100%</p>
+                                <p class="text-xs text-slate-500 font-medium">Dedikasi Edukasi</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Profile Card / Visual -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-72 sm:w-80 md:w-96">
+                            <!-- Yellow Accent Box -->
+                            <div class="absolute -inset-3 bg-mathYellow-400 rounded-3xl rotate-3 transition-transform hover:rotate-6"></div>
+                            <!-- Blue Frame -->
+                            <div class="relative bg-mathBlue-900 rounded-3xl p-3 shadow-xl">
+                                <img 
+                                    src="https://placehold.co/500x580/1e3a8a/facc15?text=Syahfina+Kayla%0ARamanda" 
+                                    onerror="this.src='https://placehold.co/500x580/1e3a8a/ffffff?text=Foto+Profil'"
+                                    alt="Foto Profil Syahfina Kayla Ramanda" 
+                                    class="w-full h-auto rounded-2xl object-cover aspect-[4/5]"
+                                >
+                                <!-- Floating Badge -->
+                                <div class="absolute -bottom-5 -left-5 bg-white p-4 rounded-2xl shadow-lg border border-slate-100 flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-mathYellow-400/20 text-mathBlue-900 flex items-center justify-center font-bold">
+                                        √x
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-slate-500 font-medium">Fokus Bidang</p>
+                                        <p class="text-sm font-bold text-mathBlue-900">Matematika & Numerasi</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: About Me -->
+        <section id="about" class="py-20 bg-white border-y border-slate-200/70">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center mb-14">
+                    <span class="text-xs font-bold tracking-wider uppercase text-mathBlue-700 bg-mathBlue-50 px-3 py-1 rounded-full">About Me</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-mathBlue-900 mt-3">Data Diri & Pendekatan Belajar</h2>
+                    <p class="text-slate-600 mt-4 leading-relaxed">
+                        Menggabungkan ketelitian analisis matematis dengan kreativitas digital untuk membantu siswa memahami konsep berhitung tanpa rasa takut.
+                    </p>
+                </div>
+
+                <!-- Grid Biodata & Hobi/Prestasi (Dari Data Gambar + Konteks Math) -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-10">
+                    <!-- Personal Data Card -->
+                    <div class="lg:col-span-7 p-7 sm:p-8 rounded-3xl bg-slate-50 border border-slate-200/80">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-10 h-10 rounded-xl bg-mathBlue-800 text-mathYellow-400 flex items-center justify-center">
+                                <i data-lucide="user-check" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-mathBlue-900">Personal Data</h3>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6 text-sm">
+                            <div class="p-3.5 rounded-2xl bg-white border border-slate-100">
+                                <span class="text-xs text-slate-400 block">Nama Lengkap</span>
+                                <span class="font-semibold text-mathBlue-900">Syahfina Kayla Ramanda</span>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-white border border-slate-100">
+                                <span class="text-xs text-slate-400 block">Tempat, Tanggal Lahir</span>
+                                <span class="font-semibold text-mathBlue-900">Surabaya, 24 September 2007</span>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-white border border-slate-100">
+                                <span class="text-xs text-slate-400 block">Alamat Domisili</span>
+                                <span class="font-semibold text-mathBlue-900">Jl. Sono Indah 7/1, Surabaya</span>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-white border border-slate-100">
+                                <span class="text-xs text-slate-400 block">Jenis Kelamin & Agama</span>
+                                <span class="font-semibold text-mathBlue-900">Perempuan • Islam</span>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-white border border-slate-100 sm:col-span-2">
+                                <span class="text-xs text-slate-400 block">Kewarganegaraan</span>
+                                <span class="font-semibold text-mathBlue-900">Indonesia</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hobby & Achievement Card -->
+                    <div class="lg:col-span-5 p-7 sm:p-8 rounded-3xl bg-mathBlue-900 text-white shadow-xl relative overflow-hidden flex flex-col justify-between">
+                        <div class="absolute -right-6 -bottom-6 text-mathBlue-800 text-8xl font-bold select-none pointer-events-none">Δ</div>
+                        <div class="relative z-10 space-y-6">
+                            <div>
+                                <div class="flex items-center gap-2.5 mb-3">
+                                    <span class="w-8 h-8 rounded-lg bg-mathYellow-400 text-mathBlue-900 flex items-center justify-center">
+                                        <i data-lucide="trophy" class="w-4 h-4"></i>
+                                    </span>
+                                    <h3 class="text-lg font-bold">Prestasi & Pencapaian</h3>
+                                </div>
+                                <ul class="space-y-2.5 text-sm text-mathBlue-100">
+                                    <li class="flex items-start gap-2">
+                                        <span class="text-mathYellow-400 font-bold">•</span>
+                                        <span>Juara 1 Kompetisi Menyanyi Tingkat Sekolah</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <span class="text-mathYellow-400 font-bold">•</span>
+                                        <span>Juara 3 Kompetisi Samroh Tingkat Pelajar</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <span class="text-mathYellow-400 font-bold">•</span>
+                                        <span>Finalis Cerdas Cermat Matematika & Bisnis Digital (Dummy)</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="pt-4 border-t border-mathBlue-800">
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-mathYellow-400 mb-3">Hobi & Minat</h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3.5 py-1.5 rounded-full bg-mathBlue-800 text-xs font-medium">🏐 Bola Voli</span>
+                                    <span class="px-3.5 py-1.5 rounded-full bg-mathBlue-800 text-xs font-medium">🎵 Mendengarkan Musik</span>
+                                    <span class="px-3.5 py-1.5 rounded-full bg-mathBlue-800 text-xs font-medium">🏃‍♀️ Lari (Running)</span>
+                                    <span class="px-3.5 py-1.5 rounded-full bg-mathBlue-800 text-xs font-medium">📐 Teka-Teki Logika</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Keahlian / Skills Pills -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-mathBlue-50/70 border border-mathBlue-100 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div>
+                        <h4 class="font-bold text-mathBlue-900 text-base">Kompetensi Pendidikan Matematika</h4>
+                        <p class="text-xs text-slate-500 mt-0.5">Keahlian pendukung pengajaran dan pengelolaan data numerik</p>
+                    </div>
+                    <div class="flex flex-wrap justify-center md:justify-end gap-2.5">
+                        <span class="px-4 py-2 rounded-xl bg-white text-mathBlue-900 text-xs font-semibold shadow-sm border border-slate-200/60">Aljabar & Aritmatika</span>
+                        <span class="px-4 py-2 rounded-xl bg-white text-mathBlue-900 text-xs font-semibold shadow-sm border border-slate-200/60">GeoGebra Dasar</span>
+                        <span class="px-4 py-2 rounded-xl bg-white text-mathBlue-900 text-xs font-semibold shadow-sm border border-slate-200/60">Statistika & Spreadsheet</span>
+                        <span class="px-4 py-2 rounded-xl bg-mathYellow-400 text-mathBlue-900 text-xs font-bold shadow-sm">Media Ajar Interaktif</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Pendidikan -->
+        <section id="pendidikan" class="py-20">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14">
+                    <span class="text-xs font-bold tracking-wider uppercase text-mathBlue-700 bg-mathBlue-50 px-3 py-1 rounded-full">Latar Belakang Akademik</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-mathBlue-900 mt-3">Riwayat Pendidikan</h2>
+                </div>
+
+                <div class="space-y-5">
+                    <!-- Item Pendidikan S1 (Dummy lanjutan tema Pendidikan Matematika) -->
+                    <div class="bg-white p-6 sm:p-7 rounded-3xl border-2 border-mathBlue-800/15 shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row gap-5 items-start">
+                        <div class="w-14 h-14 rounded-2xl bg-mathBlue-900 text-mathYellow-400 flex items-center justify-center shrink-0 font-bold text-lg">
+                            S1
+                        </div>
+                        <div class="flex-1 w-full">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                <h3 class="text-lg sm:text-xl font-bold text-mathBlue-900">S1 Pendidikan Matematika (Mahasiswa Aktif - Dummy)</h3>
+                                <span class="px-3 py-1 rounded-full bg-mathYellow-400 text-mathBlue-900 text-xs font-bold">2025 — Sekarang</span>
+                            </div>
+                            <p class="text-sm font-semibold text-mathBlue-700 mb-2">Universitas Negeri Surabaya (UNESA)</p>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Mendalami pedagogi matematika modern, pengembangan media pembelajaran berbasis teknologi, dan pemecahan masalah matematis.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item Pendidikan SMK (Data CV) -->
+                    <div class="bg-white p-6 sm:p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row gap-5 items-start">
+                        <div class="w-14 h-14 rounded-2xl bg-mathBlue-100 text-mathBlue-900 flex items-center justify-center shrink-0 font-bold text-base">
+                            SMK
+                        </div>
+                        <div class="flex-1 w-full">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                <h3 class="text-lg sm:text-xl font-bold text-mathBlue-900">SMKN 4 Surabaya</h3>
+                                <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">2022 — 2025</span>
+                            </div>
+                            <p class="text-sm font-semibold text-mathBlue-700 mb-2">Konsentrasi Keahlian Bisnis Digital</p>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Mempelajari analisis data bisnis, matematika keuangan, serta aktif dalam kegiatan ekstrakurikuler bola voli sekolah.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item Pendidikan SMP (Data CV) -->
+                    <div class="bg-white p-6 sm:p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row gap-5 items-start">
+                        <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 font-bold text-base">
+                            SMP
+                        </div>
+                        <div class="flex-1 w-full">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                <h3 class="text-lg font-bold text-mathBlue-900">SMPN 33 Surabaya</h3>
+                                <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">2019 — 2022</span>
+                            </div>
+                            <p class="text-sm text-slate-600">Aktif mengikuti kegiatan Pramuka Inti dan kelompok belajar matematika dasar.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item Pendidikan SD & TK (Data CV) -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="bg-white p-6 rounded-3xl border border-slate-200/80 shadow-sm">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-mathBlue-50 text-mathBlue-800">SD</span>
+                                <span class="text-xs font-semibold text-slate-500">2013 — 2019</span>
+                            </div>
+                            <h3 class="text-base font-bold text-mathBlue-900">SDN Sonokwijenan II/96</h3>
+                            <p class="text-xs text-slate-500 mt-1">Surabaya • Ekstrakurikuler Drumband & Pramuka Inti</p>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-3xl border border-slate-200/80 shadow-sm">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-mathYellow-400/30 text-mathBlue-900">TK</span>
+                                <span class="text-xs font-semibold text-slate-500">2011 — 2013</span>
+                            </div>
+                            <h3 class="text-base font-bold text-mathBlue-900">TK Kartini</h3>
+                            <p class="text-xs text-slate-500 mt-1">Surabaya • Aktif lomba seni & kreativitas anak</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Histori Pekerjaan & Pengalaman -->
+        <section id="pekerjaan" class="py-20 bg-white border-t border-slate-200/70">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14">
+                    <span class="text-xs font-bold tracking-wider uppercase text-mathBlue-700 bg-mathBlue-50 px-3 py-1 rounded-full">Karir & Pengalaman</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-mathBlue-900 mt-3">Histori Pekerjaan</h2>
+                </div>
+
+                <!-- Timeline Container -->
+                <div class="relative border-l-2 border-mathBlue-200 ml-4 sm:ml-6 space-y-10">
+                    <!-- Job 1 (Dummy Math Educator) -->
+                    <div class="relative pl-8 sm:pl-10">
+                        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-mathYellow-400 ring-4 ring-mathBlue-900"></span>
+                        <div class="bg-slate-50 p-6 sm:p-7 rounded-3xl border border-slate-200/80">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                                <span class="text-xs font-bold uppercase tracking-wider text-mathBlue-700 bg-mathBlue-100/80 px-3 py-1 rounded-full">2025 — Sekarang</span>
+                                <span class="text-xs font-medium text-slate-500 flex items-center gap-1">
+                                    <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Surabaya, Jawa Timur
+                                </span>
+                            </div>
+                            <h3 class="text-lg sm:text-xl font-bold text-mathBlue-900">Tutor Matematika SD & SMP (Part-Time)</h3>
+                            <p class="text-sm font-semibold text-slate-700 mb-3">Rumah Belajar Cerdas Numerasi</p>
+                            <ul class="space-y-2 text-sm text-slate-600 list-disc list-inside">
+                                <li>Membimbing siswa dalam memahami konsep dasar aljabar, pecahan, dan geometri bangun datar secara visual.</li>
+                                <li>Menyusun lembar kerja siswa (LKS) interaktif yang menyenangkan dan mudah dipahami.</li>
+                                <li>Meningkatkan rata-rata nilai evaluasi harian matematika siswa bimbingan hingga 25%.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Job 2 (Dummy Asisten/Admin Edukasi) -->
+                    <div class="relative pl-8 sm:pl-10">
+                        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-mathBlue-800 ring-4 ring-mathBlue-100"></span>
+                        <div class="bg-slate-50 p-6 sm:p-7 rounded-3xl border border-slate-200/80">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-600 bg-slate-200/70 px-3 py-1 rounded-full">2024 — 2025</span>
+                                <span class="text-xs font-medium text-slate-500 flex items-center gap-1">
+                                    <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Surabaya, Jawa Timur
+                                </span>
+                            </div>
+                            <h3 class="text-lg sm:text-xl font-bold text-mathBlue-900">Praktik Kerja Lapangan — Staf Konten & Administrasi Digital</h3>
+                            <p class="text-sm font-semibold text-slate-700 mb-3">PT Edukasi Kreatif Nusantara (Dummy)</p>
+                            <ul class="space-y-2 text-sm text-slate-600 list-disc list-inside">
+                                <li>Mengelola publikasi modul pembelajaran digital dan melakukan rekapitulasi data evaluasi peserta didik.</li>
+                                <li>Merancang infografis rumus-rumus praktis matematika untuk media sosial edukasi.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Job 3 (Pengalaman Organisasi dari CV) -->
+                    <div class="relative pl-8 sm:pl-10">
+                        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-mathBlue-800 ring-4 ring-mathBlue-100"></span>
+                        <div class="bg-slate-50 p-6 sm:p-7 rounded-3xl border border-slate-200/80">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-600 bg-slate-200/70 px-3 py-1 rounded-full">2019 — 2024</span>
+                                <span class="text-xs font-medium text-slate-500 flex items-center gap-1">
+                                    <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Surabaya, Jawa Timur
+                                </span>
+                            </div>
+                            <h3 class="text-lg sm:text-xl font-bold text-mathBlue-900">Koordinator Kegiatan Ekstrakurikuler & Kepanduan</h3>
+                            <p class="text-sm font-semibold text-slate-700 mb-3">SMKN 4 Surabaya & SMPN 33 Surabaya</p>
+                            <ul class="space-y-2 text-sm text-slate-600 list-disc list-inside">
+                                <li>Aktif dalam tim ekstrakurikuler bola voli SMKN 4 Surabaya serta melatih kedisiplinan dan kerja sama tim.</li>
+                                <li>Anggota Pramuka Inti yang melatih kepemimpinan, ketangkasan, dan manajemen acara sekolah.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Kontak -->
+        <section id="kontak" class="py-20 bg-mathBlue-900 text-white relative overflow-hidden">
+            <!-- Aksen Geometris Minimalis -->
+            <div class="absolute top-0 right-0 w-72 h-72 bg-mathBlue-800 rounded-full -translate-y-1/2 translate-x-1/3 opacity-50 pointer-events-none"></div>
+            <div class="absolute bottom-0 left-0 w-64 h-64 bg-mathYellow-400/10 rounded-full translate-y-1/2 -translate-x-1/3 pointer-events-none"></div>
+
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <!-- Info Kontak -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="text-xs font-bold tracking-wider uppercase text-mathBlue-900 bg-mathYellow-400 px-3 py-1 rounded-full">Kontak</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">Mari Berdiskusi & Berkolaborasi</h2>
+                        <p class="text-mathBlue-100 text-sm leading-relaxed">
+                            Silakan hubungi saya untuk kebutuhan bimbingan belajar matematika SD/SMP, pembuatan media ajar digital, maupun diskusi seputar pendidikan matematika.
+                        </p>
+
+                        <div class="space-y-4 pt-2">
+                            <div class="flex items-center gap-4">
+                                <div class="w-11 h-11 rounded-2xl bg-mathBlue-800 text-mathYellow-400 flex items-center justify-center shrink-0">
+                                    <i data-lucide="mail" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-mathBlue-200">Email</p>
+                                    <p class="text-sm font-semibold">syahfina.kayla@mathedu.id</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                                <div class="w-11 h-11 rounded-2xl bg-mathBlue-800 text-mathYellow-400 flex items-center justify-center shrink-0">
+                                    <i data-lucide="phone" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-mathBlue-200">WhatsApp / Telepon</p>
+                                    <p class="text-sm font-semibold">+62 857-1234-5678</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                                <div class="w-11 h-11 rounded-2xl bg-mathBlue-800 text-mathYellow-400 flex items-center justify-center shrink-0">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-mathBlue-200">Alamat</p>
+                                    <p class="text-sm font-semibold">Jl. Sono Indah 7/1, Surabaya, Jawa Timur</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Kontak -->
+                    <div class="lg:col-span-7 bg-white text-slate-800 p-6 sm:p-8 rounded-3xl shadow-2xl">
+                        <h3 class="text-xl font-bold text-mathBlue-900 mb-6">Kirim Pesan ke Fina</h3>
+                        <form id="contact-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="nama" class="block text-xs font-semibold text-slate-700 mb-1.5">Nama Lengkap</label>
+                                    <input type="text" id="nama" required placeholder="Contoh: Ibu Dian" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:border-mathBlue-700 focus:ring-2 focus:ring-mathBlue-700/20 transition-all">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-xs font-semibold text-slate-700 mb-1.5">Alamat Email</label>
+                                    <input type="email" id="email" required placeholder="dian@email.com" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:border-mathBlue-700 focus:ring-2 focus:ring-mathBlue-700/20 transition-all">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="topik" class="block text-xs font-semibold text-slate-700 mb-1.5">Keperluan</label>
+                                <select id="topik" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:border-mathBlue-700 focus:ring-2 focus:ring-mathBlue-700/20 transition-all">
+                                    <option value="Les Privat Matematika">Les Privat Matematika (SD/SMP)</option>
+                                    <option value="Kolaborasi Media Ajar">Kolaborasi Media Ajar & Modul</option>
+                                    <option value="Tawaran Mengajar">Tawaran Mengajar / Asisten Tutor</option>
+                                    <option value="Lainnya">Diskusi Lainnya</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="pesan" class="block text-xs font-semibold text-slate-700 mb-1.5">Pesan Anda</label>
+                                <textarea id="pesan" rows="4" required placeholder="Tuliskan pesan atau jadwal diskusi yang diinginkan..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:border-mathBlue-700 focus:ring-2 focus:ring-mathBlue-700/20 transition-all"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-mathYellow-400 hover:bg-mathYellow-500 text-mathBlue-900 font-bold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                                <span>Kirim Pesan</span>
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                            </button>
+                        </form>
+
+                        <!-- Notifikasi Pengganti Alert -->
+                        <div id="form-feedback" class="hidden mt-4 p-4 rounded-xl bg-mathBlue-50 border border-mathBlue-200 text-mathBlue-900 text-sm flex items-center gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-mathBlue-700 shrink-0"></i>
+                            <span id="feedback-text">Terima kasih! Pesan Anda telah berhasil terkirim.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-mathBlue-950 text-mathBlue-200 py-8 border-t border-mathBlue-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-md bg-mathYellow-400 text-mathBlue-900 font-bold flex items-center justify-center">∑</span>
+                <span>&copy; 2026 Syahfina Kayla Ramanda — Portofolio Pendidikan Matematika.</span>
+            </div>
+            <div class="flex items-center gap-5">
+                <a href="#beranda" class="hover:text-mathYellow-400 transition-colors">Beranda</a>
+                <a href="#about" class="hover:text-mathYellow-400 transition-colors">About Me</a>
+                <a href="#pendidikan" class="hover:text-mathYellow-400 transition-colors">Pendidikan</a>
+                <a href="#pekerjaan" class="hover:text-mathYellow-400 transition-colors">Histori Pekerjaan</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Interactivity -->
+    <script>
+        // Inisialisasi ikon Lucide
+        lucide.createIcons();
+
+        // 1. Toggle Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Tutup menu mobile saat link diklik
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Active Nav Link Highlight saat Scroll (ScrollSpy)
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 140;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('bg-white', 'text-mathBlue-900', 'shadow-sm');
+                link.classList.add('text-slate-600');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('bg-white', 'text-mathBlue-900', 'shadow-sm');
+                    link.classList.remove('text-slate-600');
+                }
+            });
+        });
+
+        // 3. Simulasi Pengiriman Form Kontak
+        const contactForm = document.getElementById('contact-form');
+        const formFeedback = document.getElementById('form-feedback');
+        const feedbackText = document.getElementById('feedback-text');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const nama = document.getElementById('nama').value;
+            const topik = document.getElementById('topik').value;
+
+            feedbackText.textContent = `Halo ${nama}, pesan Anda terkait "${topik}" sudah diterima oleh Fina! Terima kasih telah menghubungi.`;
+            formFeedback.classList.remove('hidden');
+            contactForm.reset();
+
+            setTimeout(() => {
+                formFeedback.classList.add('hidden');
+            }, 6000);
+        });
+    </script>
+</body>
+</html>
